@@ -1,0 +1,43 @@
+<html>
+<head>
+ <style>
+    body {
+        background-color: purple;
+        padding: 20px;
+    }
+h2{
+    text-align: center;
+   }
+    a {
+        text-decoration: none;
+        color: white;
+    }
+</style>
+</head>
+<body>
+    <h2>Гараас k бүхэл тоо өгөгдсөн бол оронг тоол. /458 → 3, 45698→ 5/</h2>
+    <input type="number" id="too"><br>
+    <button onclick="dayum()">Dayum</button><br>
+    <p id="d"></p>
+    <script>
+        function dayum(){
+            var k,oron=0
+            k=Number(document.getElementById("too").value);
+            k=Math.abs(k);
+            if(k===0){
+            oron=1;
+            }
+            else{
+                while(k>0){
+                    k=Math.floor(k/10);
+                    oron++;
+                }
+            }
+            document.getElementById("d").innerText=oron;
+        }
+    </script>
+        <a href="index.html">index</a><br>
+        <a href="bodlogo2.html">bodlogo 2</a><br>
+        <a href="bodlogo3.html">bodlogo 3</a><br>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<html>
+    <head>
+<style>
+    body {
+        background-color: cyan;
+        padding: 20px;
+    }
+   h2{
+    text-align: center;
+   }
+    a {
+        text-decoration: none;
+        color: white;
+    }
+</style>
+    </head>
+    <body>
+        <h2>Гараас өгөгдсөн бүхэл тоо 28-тай тэнцүү эсэхийг ол.</h2>
+        <input type="number" id="d"><br>
+        <button onclick="dayum()">Dayum</button><br>
+        <p id="p"></p>
+        <script>
+            function dayum(){
+                var a,n;
+                a=document.getElementById("d").value;
+                n=a%10;
+                document.getElementById("p").innerHTML=n;
+            }
+        </script>
+        <a href="index.html">index</a><br>
+        <a href="bodlogo2.html">bodlogo 2</a><br>
+        <a href="bodlogo3.html">bodlogo 3</a><br>
+    </body>
+</html>

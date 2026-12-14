@@ -1,0 +1,39 @@
+<html>
+    <head>
+    <style>
+    body {
+        background-color: red;
+        padding: 20px;
+    }
+h2{
+    text-align: center;
+   }
+    a {
+        text-decoration: none;
+        color: white;
+    }
+</style>
+    </head>
+    <body>
+        <h2>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h2>
+        <input type="number" id="d"><br>
+        <button onclick="dayum()">Dayum</button><br>
+        <script>
+            function dayum(){
+                var a,n,count=0;
+                n=document.getElementById("d").value;
+                while(n!=0){
+                    a=n%10;
+                    n=(n-a)/10;
+                    if(a==3){
+                        count++;
+                    }
+                }
+            window.alert(count);
+            }
+        </script>
+        <a href="index.html">index</a><br>
+        <a href="bodlogo2.html">bodlogo 2</a><br>
+        <a href="bodlogo3.html">bodlogo 3</a><br>
+    </body>
+</html>
